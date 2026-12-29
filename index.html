@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="en" class="curtain-locked">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forever With You — A Love Proposal</title>
+
+    <!-- Romantic Luxury Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="curtain-locked">
+    <!-- Continuous Background Heart Symbols & Stardust Canvas -->
+    <canvas id="hearts-bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Drifting 3D Rose Petals Layer -->
+    <div id="petals-layer" aria-hidden="true"></div>
+
+    <!-- Full-Screen Celebration Fireworks Canvas -->
+    <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+
+    <!-- Fixed Top-Right Music Control (Only Fixed Utility Button) -->
+    <button
+      id="musicToggleBtn"
+      class="music-pill"
+      type="button"
+      aria-label="Toggle Romantic Music"
+    >
+      <span class="music-dot"></span>
+      <span id="musicBtnLabel">Music: Off</span>
+    </button>
+
+    <!-- =========================================================
+       OPENING VELVET CURTAIN (No Scrollbar Until Opened)
+       ========================================================= -->
+    <div
+      id="curtain-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Opening Invitation"
+    >
+      <div class="curtain-panel curtain-left"></div>
+      <div class="curtain-panel curtain-right"></div>
+
+      <div class="curtain-content">
+        <div class="crystal-heart-wrap" aria-hidden="true">
+          <div class="orbit-ring"></div>
+          <div class="crystal-heart">♥</div>
+        </div>
+        <p class="curtain-eyebrow">A Private Letter Written Only For You</p>
+        <h1 class="curtain-title">Every Beat of My Heart</h1>
+        <p class="curtain-subtitle">
+          Step inside five quiet chapters of everything you mean to me.
+        </p>
+        <button id="openHeartBtn" class="btn-gold-primary" type="button">
+          Open My Heart ❤️
+        </button>
+      </div>
+    </div>
+
+    <!-- =========================================================
+       MAIN LUXURY PROPOSAL EXPERIENCE
+       ========================================================= -->
+    <main id="main-experience">
+      <!-- HERO SECTION (Uncluttered — Zero Scroll Buttons) -->
+      <section class="hero-section">
+        <div class="hero-inner">
+          <div class="hero-arch-frame">
+            <img id="hero-portrait" src="" alt="Romantic couple portrait" />
+            <div class="arch-shimmer"></div>
+          </div>
+
+          <div class="hero-copy">
+            <p class="section-eyebrow">Midnight Rose &amp; Champagne Gold</p>
+            <h1 class="hero-title">You Are My Forever</h1>
+            <p class="hero-lead">
+              In a world full of fleeting moments, loving you is the one story I
+              want to live every single day. Open each chapter below — every
+              card holds a piece of my heart waiting just for you.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FIVE INTERACTIVE 3D PROPOSAL CHAPTERS (3 + 2 Grid) -->
+      <section class="chapters-section" aria-label="Five Chapters of Our Love">
+        <div class="section-header">
+          <p class="section-eyebrow">Five Interactive Chapters</p>
+          <h2 class="section-title">Open Every Chapter of Us</h2>
+          <p class="section-subtitle">
+            Click any card to enter its own world of memories, letters, hearts,
+            stars, and vows.
+          </p>
+        </div>
+
+        <div class="chapters-grid" id="chapters-grid">
+          <!-- Chapter 1 Card -->
+          <article
+            class="chapter-card"
+            data-modal="modal-ch1"
+            tabindex="0"
+            role="button"
+          >
+            <div class="card-glare"></div>
+            <div class="card-photo-wrap">
+              <img id="cover-1" src="" alt="Chapter 1 cover" />
+              <span class="chapter-badge">Chapter I</span>
+            </div>
+            <div class="card-body">
+              <h3>Our Story in 3D</h3>
+              <p>
+                Spinning memories — tap any card inside to pause and read its
+                hidden quote.
+              </p>
+              <span class="card-cta">Enter Chapter →</span>
+            </div>
+          </article>
+
+          <!-- Chapter 2 Card -->
+          <article
+            class="chapter-card"
+            data-modal="modal-ch2"
+            tabindex="0"
+            role="button"
+          >
+            <div class="card-glare"></div>
+            <div class="card-photo-wrap">
+              <img id="cover-2" src="" alt="Chapter 2 cover" />
+              <span class="chapter-badge">Chapter II</span>
+            </div>
+            <div class="card-body">
+              <h3>My Heart's Letter to You</h3>
+              <p>
+                Break the golden wax seal to unfold a four-part illustrated love
+                journal.
+              </p>
+              <span class="card-cta">Break the Seal →</span>
+            </div>
+          </article>
+
+          <!-- Chapter 3 Card -->
+          <article
+            class="chapter-card"
+            data-modal="modal-ch3"
+            tabindex="0"
+            role="button"
+          >
+            <div class="card-glare"></div>
+            <div class="card-photo-wrap">
+              <img id="cover-3" src="" alt="Chapter 3 cover" />
+              <span class="chapter-badge">Chapter III</span>
+            </div>
+            <div class="card-body">
+              <h3>Inside Every Heartbeat</h3>
+              <p>
+                Flip six velvet hearts to reveal secret photos and the reasons I
+                adore you.
+              </p>
+              <span class="card-cta">Open the Hearts →</span>
+            </div>
+          </article>
+
+          <!-- Chapter 4 Card -->
+          <article
+            class="chapter-card"
+            data-modal="modal-ch4"
+            tabindex="0"
+            role="button"
+          >
+            <div class="card-glare"></div>
+            <div class="card-photo-wrap">
+              <img id="cover-4" src="" alt="Chapter 4 cover" />
+              <span class="chapter-badge">Chapter IV</span>
+            </div>
+            <div class="card-body">
+              <h3>Written in the Stars</h3>
+              <p>
+                Wish upon moving shooting stars and explore five tomorrows I
+                dream of with you.
+              </p>
+              <span class="card-cta">Gaze at the Sky →</span>
+            </div>
+          </article>
+
+          <!-- Chapter 5 Card -->
+          <article
+            class="chapter-card"
+            data-modal="modal-ch5"
+            tabindex="0"
+            role="button"
+          >
+            <div class="card-glare"></div>
+            <div class="card-photo-wrap">
+              <img id="cover-5" src="" alt="Chapter 5 cover" />
+              <span class="chapter-badge">Chapter V</span>
+            </div>
+            <div class="card-body">
+              <h3>The Ring &amp; Eternal Vow</h3>
+              <p>
+                Watch our ring ceremony cinema, reveal the diamond ring, and
+                seal four vows.
+              </p>
+              <span class="card-cta">View the Vows →</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- GRAND FINAL PROPOSAL ALTAR (Strictly Fixed Buttons) -->
+      <section class="proposal-section" aria-label="Final Proposal">
+        <div class="proposal-altar">
+          <div class="altar-emblem" aria-hidden="true">✦ ♥ ✦</div>
+          <p class="section-eyebrow">One Question, A Lifetime of Answers</p>
+          <h2 class="proposal-question">Will You Marry Me?</h2>
+          <p class="proposal-note">
+            You don't just make my days brighter — you make my whole life feel
+            like home. Take all the time your heart needs, and answer whenever
+            you're ready.
+          </p>
+
+          <div class="proposal-actions">
+            <button id="yesBtn" class="btn-gold-primary" type="button">
+              Yes, Forever! ❤️
+            </button>
+            <button id="notYetBtn" class="btn-velvet-secondary" type="button">
+              Not Yet... 💭
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+       MODAL 1: CHAPTER I — 3D CLICK-TO-PAUSE CAROUSEL
+       (Zero Rotate / Pause Buttons)
+       ========================================================= -->
+    <div id="modal-ch1" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card modal-wide">
+        <button class="modal-close" type="button" aria-label="Close modal">
+          ✕
+        </button>
+        <div class="modal-header">
+          <p class="section-eyebrow">Chapter I</p>
+          <h2>Our Story in 3D</h2>
+          <p class="modal-hint">
+            Click any spinning memory card to pause and spotlight it. Click the
+            active card again to resume spinning.
+          </p>
+        </div>
+
+        <div class="ch1-stage">
+          <div class="carousel-3d" id="ch1-carousel"></div>
+        </div>
+
+        <div class="ch1-story-panel" id="ch1-story-panel">
+          <span class="story-tag" id="ch1-story-tag"
+            >Spinning Through Memories</span
+          >
+          <h3 id="ch1-story-title">Tap Any Card Above to Read Its Story</h3>
+          <p id="ch1-story-text">
+            Every photograph circling above holds a chapter of how effortlessly
+            you became my favorite person in the world. Tap whichever moment
+            catches your eye to hold it still.
+          </p>
+          <blockquote id="ch1-story-quote">
+            "Some people arrive in your life quietly, and suddenly everything
+            makes sense."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+       MODAL 2: CHAPTER II — WAX-SEALED ENVELOPE & PHOTO JOURNAL
+       ========================================================= -->
+    <div id="modal-ch2" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card modal-wide">
+        <button class="modal-close" type="button" aria-label="Close modal">
+          ✕
+        </button>
+        <div class="modal-header">
+          <p class="section-eyebrow">Chapter II</p>
+          <h2>My Heart's Letter to You</h2>
+        </div>
+
+        <!-- 3D Envelope View -->
+        <div id="ch2-envelope-view" class="envelope-stage">
+          <div class="luxury-envelope" id="luxuryEnvelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-pocket"></div>
+            <button
+              id="waxSealBtn"
+              class="wax-seal"
+              type="button"
+              aria-label="Break wax seal to read letter"
+            >
+              <span>♥</span>
+            </button>
+          </div>
+          <p class="envelope-prompt">
+            Tap the golden wax seal to unfold my letter
+          </p>
+        </div>
+
+        <!-- Illustrated Ivory Parchment Love Journal -->
+        <div id="ch2-journal-view" class="journal-view hidden">
+          <div class="parchment-sheet">
+            <p class="parchment-salutation">My Dearest Love,</p>
+            <p class="parchment-intro">
+              There are a thousand small things I never say loudly enough, so I
+              wanted to write them clearly here — so you can read them slowly
+              and always know how deeply you are cherished.
+            </p>
+
+            <div id="ch2-journal-entries" class="journal-entries"></div>
+
+            <div class="parchment-footer">
+              <p class="parchment-signoff">
+                Yours, today and in every tomorrow,<br /><span
+                  >Always &amp; Completely</span
+                >
+              </p>
+              <button
+                id="refoldLetterBtn"
+                class="btn-velvet-small"
+                type="button"
+              >
+                Seal Envelope Again
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+       MODAL 3: CHAPTER III — UPRIGHT-TEXT FLIP HEART CARDS
+       ========================================================= -->
+    <div id="modal-ch3" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card modal-wide">
+        <button class="modal-close" type="button" aria-label="Close modal">
+          ✕
+        </button>
+        <div class="modal-header">
+          <p class="section-eyebrow">Chapter III</p>
+          <h2>Inside Every Heartbeat</h2>
+          <p class="modal-hint">
+            Tap any velvet heart to flip and reveal its hidden photo. Tap an
+            open heart again to close it.
+          </p>
+        </div>
+
+        <div class="ch3-layout">
+          <!-- Main Animated Showcase -->
+          <div class="ch3-showcase-panel">
+            <div class="ch3-counter-bar">
+              <span id="ch3-count-text">0 / 6 Hearts Opened</span>
+              <div class="ch3-meter"><div id="ch3-meter-fill"></div></div>
+            </div>
+
+            <div class="ch3-photo-stage" id="ch3-photo-stage">
+              <img
+                id="ch3-main-img"
+                src=""
+                alt="Featured romantic moment"
+                class="hidden"
+              />
+              <div id="ch3-empty-state" class="ch3-empty-state">
+                <div class="empty-heart-icon">♥</div>
+                <p>Tap a heart card to illuminate a reason I adore you.</p>
+              </div>
+            </div>
+
+            <div class="ch3-caption-box">
+              <h3 id="ch3-main-title">Six Hidden Reasons</h3>
+              <p id="ch3-main-desc">
+                Each heart holds a unique memory and photograph waiting to be
+                revealed.
+              </p>
+            </div>
+          </div>
+
+          <!-- 6 Interactive 3D Heart Cards -->
+          <div class="ch3-hearts-grid" id="ch3-hearts-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+       MODAL 4: CHAPTER IV — CELESTIAL CONSTELLATION DECK
+       ========================================================= -->
+    <div id="modal-ch4" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card modal-wide modal-starry">
+        <canvas id="ch4-stars-canvas" aria-hidden="true"></canvas>
+
+        <div class="ch4-scroll-wrap" id="ch4-scroll-wrap">
+          <button class="modal-close" type="button" aria-label="Close modal">
+            ✕
+          </button>
+
+          <div class="ch4-content">
+            <div class="modal-header">
+              <p class="section-eyebrow">Chapter IV</p>
+              <h2>Written in the Stars</h2>
+              <p class="modal-hint">
+                Tap the starry sky for a shooting star — swipe or choose a star
+                below to explore our tomorrows.
+              </p>
+            </div>
+
+            <!-- Glowing Constellation Star Navigation -->
+            <div
+              class="ch4-constellation-bar"
+              id="ch4-constellation-bar"
+              role="tablist"
+              aria-label="Future Dreams"
+            ></div>
+
+            <!-- Celestial Dream Showcase (Swipe + Arrows Friendly) -->
+            <div class="ch4-deck" id="ch4-deck">
+              <div class="ch4-visual-wrap">
+                <button
+                  id="ch4PrevBtn"
+                  class="ch4-nav-btn"
+                  type="button"
+                  aria-label="Previous dream"
+                >
+                  ‹
+                </button>
+
+                <div class="ch4-dream-frame">
+                  <img
+                    id="ch4-active-img"
+                    src=""
+                    alt="Future dream destination"
+                  />
+                  <span class="ch4-dream-pill" id="ch4-dream-tag">Dream I</span>
+                </div>
+
+                <button
+                  id="ch4NextBtn"
+                  class="ch4-nav-btn"
+                  type="button"
+                  aria-label="Next dream"
+                >
+                  ›
+                </button>
+              </div>
+
+              <div class="ch4-dream-card">
+                <h3 id="ch4-dream-title"></h3>
+                <p id="ch4-dream-desc"></p>
+
+                <div class="ch4-card-footer">
+                  <span id="ch4-wish-counter" class="ch4-wish-count"
+                    >✨ Wishes Made: 0</span
+                  >
+                  <button
+                    id="ch4WishBtn"
+                    class="btn-velvet-small"
+                    type="button"
+                  >
+                    Make a Wish 🌠
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- =========================================================
+       MODAL 5: CHAPTER V — RING CEREMONY VIDEO + 3D RING + VOWS
+       ========================================================= -->
+    <div id="modal-ch5" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card modal-wide">
+        <button class="modal-close" type="button" aria-label="Close modal">
+          ✕
+        </button>
+        <div class="modal-header">
+          <p class="section-eyebrow">Chapter V</p>
+          <h2>Our Ring Ceremony &amp; Eternal Vow</h2>
+        </div>
+
+        <!-- Mode Switcher Tabs (Strictly Fixed) -->
+        <div class="ch5-tabs" role="tablist">
+          <button class="ch5-tab active" data-tab="ceremony" type="button">
+            Our Ring Ceremony Film
+          </button>
+          <button class="ch5-tab" data-tab="ringbox" type="button">
+            Crystal-Clear Diamond Ring
+          </button>
+        </div>
+
+        <!-- TAB 1: HTML5 Video + Automatic 60fps Interlocking Rings Canvas Fallback -->
+        <div id="ch5-tab-ceremony" class="ch5-panel active">
+          <div class="cinema-frame">
+            <!-- Built-in 60fps Canvas Mini-Film Fallback -->
+            <canvas id="ch5-ceremony-canvas"></canvas>
+
+            <!-- Real HTML5 Ring Exchange Video (MP4 16:9, H.264/AAC, muted autoplay loop) -->
+            <video id="ring-ceremony-video" autoplay muted loop playsinline>
+              <source id="ring-video-source" src="" type="video/mp4" />
+            </video>
+
+            <div class="cinema-caption-overlay">
+              <p id="ch5-cinema-caption">
+                Two hearts, one quiet promise, and a lifetime of holding hands.
+              </p>
+            </div>
+
+            <button id="ch5PlayPauseBtn" class="cinema-ctrl-btn" type="button">
+              Pause
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 2: Interactive 3D Velvet Ring Box & Diamond Reveal -->
+        <div id="ch5-tab-ringbox" class="ch5-panel">
+          <div class="ringbox-stage">
+            <div class="ring-sunburst" id="ringSunburst"></div>
+
+            <div class="ring-display" id="ringDisplay">
+              <svg
+                class="diamond-ring-svg"
+                viewBox="0 0 200 200"
+                aria-label="Sparkling diamond engagement ring"
+              >
+                <defs>
+                  <linearGradient
+                    id="goldBand"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" stop-color="#fff4d2" />
+                    <stop offset="45%" stop-color="#e5c07b" />
+                    <stop offset="100%" stop-color="#a87c35" />
+                  </linearGradient>
+                  <linearGradient
+                    id="diamondGrad"
+                    x1="0%"
+                    y1="0%"
+                    x2="100%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" stop-color="#ffffff" />
+                    <stop offset="50%" stop-color="#e3f3ff" />
+                    <stop offset="100%" stop-color="#c4ddf5" />
+                  </linearGradient>
+                </defs>
+                <!-- Gold Ring Band -->
+                <circle
+                  cx="100"
+                  cy="118"
+                  r="52"
+                  fill="none"
+                  stroke="url(#goldBand)"
+                  stroke-width="11"
+                />
+                <circle
+                  cx="100"
+                  cy="118"
+                  r="52"
+                  fill="none"
+                  stroke="#fff7df"
+                  stroke-width="2"
+                  opacity="0.7"
+                />
+                <!-- Prongs -->
+                <path
+                  d="M84 68 L90 50 M116 68 L110 50 M100 66 L100 46"
+                  stroke="url(#goldBand)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <!-- Solitaire Diamond -->
+                <polygon
+                  points="100,20 126,44 100,66 74,44"
+                  fill="url(#diamondGrad)"
+                  stroke="#ffffff"
+                  stroke-width="1.5"
+                />
+                <polygon
+                  points="100,20 113,44 100,66 87,44"
+                  fill="#ffffff"
+                  opacity="0.55"
+                />
+                <line
+                  x1="74"
+                  y1="44"
+                  x2="126"
+                  y2="44"
+                  stroke="#ffffff"
+                  stroke-width="1.2"
+                  opacity="0.85"
+                />
+              </svg>
+            </div>
+
+            <div
+              class="velvet-box"
+              id="velvetRingBox"
+              role="button"
+              tabindex="0"
+              aria-label="Open velvet ring box"
+            >
+              <div class="velvet-box-lid">
+                <span class="box-clasp"></span>
+              </div>
+              <div class="velvet-box-base"></div>
+            </div>
+
+            <button
+              id="toggleRingBoxBtn"
+              class="btn-velvet-small"
+              type="button"
+            >
+              Open Velvet Ring Box
+            </button>
+          </div>
+        </div>
+
+        <!-- Four Sealable Eternal Vows -->
+        <div class="vows-section">
+          <h3 class="vows-heading">Tap Each Vow to Seal It in Gold</h3>
+          <div class="vows-grid" id="ch5-vows-grid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+       MODAL: "YES, FOREVER!" CELEBRATION KEEPSAKE CARD
+       ========================================================= -->
+    <div id="modal-yes" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card modal-celebration">
+        <button class="modal-close" type="button" aria-label="Close modal">
+          ✕
+        </button>
+        <p class="section-eyebrow">Official Forever Keepsake</p>
+        <h2 class="celebration-title">Our Forever Begins</h2>
+
+        <div class="celebration-photo-wrap">
+          <img id="yes-modal-img" src="" alt="Bride and groom embracing" />
+        </div>
+
+        <p class="celebration-message">
+          You just turned my favorite dream into my real life. Thank you for
+          trusting me with your heart, your laughter, your quiet evenings, and
+          every adventure ahead of us. I promise to stand beside you with
+          patience, warmth, and unwavering love — today and always.
+        </p>
+
+        <div class="modal-fixed-actions">
+          <button
+            id="replayFireworksBtn"
+            class="btn-gold-primary"
+            type="button"
+          >
+            Launch Fireworks Again ✨
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+       MODAL: "NOT YET..." PATIENCE & UNCONDITIONAL LOVE CARD
+       ========================================================= -->
+    <div id="modal-notyet" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card modal-patience">
+        <button class="modal-close" type="button" aria-label="Close modal">
+          ✕
+        </button>
+        <p class="section-eyebrow">No Rush, Only Love</p>
+        <h2 class="patience-title">I Will Wait With a Full Heart</h2>
+
+        <div class="celebration-photo-wrap">
+          <img id="notyet-modal-img" src="" alt="Romantic golden hour couple" />
+        </div>
+
+        <blockquote class="patience-quote">
+          "Real love never hurries or pressures — it stands steadily beside you
+          until your heart feels completely ready."
+        </blockquote>
+
+        <p class="patience-message">
+          Whether you need a little more time, another quiet walk together, or a
+          hundred more sunsets — my feelings for you won't fade for a single
+          second. Take all the time you need.
+        </p>
+
+        <div class="modal-fixed-actions">
+          <button id="switchToYesBtn" class="btn-gold-primary" type="button">
+            Actually, Yes Forever! ❤️
+          </button>
+          <button
+            id="closePatienceBtn"
+            class="btn-velvet-secondary"
+            type="button"
+          >
+            I'll Think With a Smile
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
